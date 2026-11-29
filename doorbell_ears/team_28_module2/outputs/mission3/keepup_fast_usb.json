@@ -1,0 +1,81 @@
+{
+  "fast_usb": {
+    "setting": {
+      "name": "keepup",
+      "fs": 16000,
+      "antialias": true,
+      "fmt": "i16",
+      "scale": 1.0,
+      "win": 480,
+      "hop": 320,
+      "nfft": 512,
+      "mels": 40,
+      "mfcc": 0
+    },
+    "speed": 1.0,
+    "spp": 320,
+    "skip": [],
+    "ids": [
+      0,
+      15,
+      30,
+      45,
+      60,
+      75,
+      90,
+      105,
+      120,
+      135
+    ],
+    "expected_features": 499,
+    "lost_features": 0,
+    "bad_crc_back": 0,
+    "packets_sent": 500,
+    "bytes_sent": 320000,
+    "send_seconds": 10.000220666988753,
+    "audio_seconds": 10.0,
+    "board": {
+      "why": "end",
+      "frames_ok": 501,
+      "bad_crc": 0,
+      "bad_len": 0,
+      "seq_gaps": 0,
+      "dup": 0,
+      "samples": 160000,
+      "stored": 0,
+      "where": "none",
+      "store_full": 0,
+      "features": 499,
+      "max_us": 1446,
+      "avg_us": 1306,
+      "uart_errors": 0,
+      "ms": 9986,
+      "pos": 160000,
+      "spp": 320,
+      "gap_samples": 0,
+      "windows_dropped": 0
+    },
+    "ready": {
+      "fs": 16000,
+      "fmt": "i16",
+      "win": 480,
+      "hop": 320,
+      "nfft": 512,
+      "out": 40,
+      "feat": 1,
+      "store": "none",
+      "cap": 0
+    },
+    "compute_us_mean": 1306.6192384769538,
+    "compute_us_max": 1446,
+    "lag_s_median": 0.017570458992850035,
+    "lag_s_max": 0.02744433400221169,
+    "lag_s_last": 0.016994834004435688,
+    "vs_numpy": {
+      "max_abs_diff_db": 7.269652235208923e-05,
+      "mean_abs_diff_db": 1.894596229602453e-06,
+      "frames_compared": 499
+    },
+    "budget_us": 20000.0
+  }
+}

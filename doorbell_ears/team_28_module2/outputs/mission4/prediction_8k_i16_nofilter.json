@@ -1,0 +1,8 @@
+{
+  "samples": 1152000,
+  "packets_D": 3600,
+  "packets_total_with_END": 3601,
+  "feature_frames": 7199,
+  "frames_per_clip_clean": 49,
+  "straddling_frames": 143
+}

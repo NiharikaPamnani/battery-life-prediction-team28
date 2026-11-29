@@ -1,0 +1,33 @@
+{
+  "info": {
+    "cpu_mhz": 240,
+    "heap_free": 299200,
+    "heap_largest": 245748,
+    "psram_size": 8388608,
+    "psram_free": 8350688,
+    "psram_largest": 8257524,
+    "flash_chip": 16777216,
+    "fs_total": 13500416,
+    "fs_used": 8192,
+    "stored": 0,
+    "where": "none"
+  },
+  "sram": {
+    "largest_block": 245748,
+    "asked": 233460,
+    "stored": 233460,
+    "store_full": 101,
+    "seconds_16k_i16": 7.295625,
+    "seconds_16k_i8": 14.59125,
+    "seconds_8k_i8": 29.1825
+  },
+  "psram": {
+    "largest_block": 8257524,
+    "asked": 7844646,
+    "stored": 4608000,
+    "store_full": 0,
+    "seconds_16k_i16": 144.0,
+    "seconds_16k_i8": 288.0,
+    "seconds_8k_i8": 576.0
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "room": {
+    "whine": 7320.242129967357,
+    "whine_amp": 0.05572660099401717,
+    "hum": 100.0,
+    "noise": 0.00454384543203275
+  },
+  "aliasing": {
+    "peaks": {
+      "48000_raw": {
+        "freq_hz": 7320.0,
+        "level_db": -25.406283135564994
+      },
+      "8000_raw": {
+        "freq_hz": 680.0,
+        "level_db": -25.40397632221905
+      },
+      "8000_aa": {
+        "freq_hz": 1886.0,
+        "level_db": -76.58315613903605
+      }
+    },
+    "whine_true_hz": 7320.242129967357,
+    "predicted_alias_at_8k_hz": 679.757870032643,
+    "explanation": "The whine at 7320.2 Hz is above the 4 kHz Nyquist limit of 8 kHz sampling, so it folds to |7320.2 - 8000| = 679.8 Hz, right inside the speech band. The filter removes it BEFORE sampling; once folded, a 680 Hz alias is indistinguishable from a real 680 Hz sound, so no filter afterwards can remove it."
+  },
+  "sqnr_db": {
+    "word_i16_S1.0": 82.69,
+    "word_i16_S0.75": 85.26,
+    "word_i16_S0.5": 88.7,
+    "word_i16_S0.25": 11.93,
+    "word_i16_S0.1": 4.06,
+    "word_i16_S0.05": 1.97,
+    "word_i8_S1.0": 34.36,
+    "word_i8_S0.75": 36.93,
+    "word_i8_S0.5": 40.44,
+    "word_i8_S0.25": 11.99,
+    "word_i8_S0.1": 4.08,
+    "word_i8_S0.05": 1.98,
+    "silence_i16_S1.0": 62.96,
+    "silence_i16_S0.75": 65.45,
+    "silence_i16_S0.5": 69.0,
+    "silence_i16_S0.25": 75.01,
+    "silence_i16_S0.1": 83.01,
+    "silence_i16_S0.05": 88.98,
+    "silence_i8_S1.0": 14.69,
+    "silence_i8_S0.75": 17.21,
+    "silence_i8_S0.5": 20.7,
+    "silence_i8_S0.25": 26.79,
+    "silence_i8_S0.1": 34.75,
+    "silence_i8_S0.05": 40.79
+  },
+  "peak_abs": 0.7200520634651184,
+  "peak_per_class": {
+    "on": 0.6906143426895142,
+    "off": 0.7200520634651184,
+    "stop": 0.6780916452407837,
+    "go": 0.6945231556892395,
+    "_unknown": 0.6941285133361816,
+    "_silence": 0.04933952912688255
+  },
+  "clipped_fraction": {
+    "1.0": 0.0,
+    "0.75": 0.0,
+    "0.5": 0.0010690104166666667,
+    "0.25": 0.01673046875,
+    "0.1": 0.06870008680555556,
+    "0.05": 0.1221796875
+  },
+  "all_clips_sqnr_db": {
+    "i16_S1.0": 77.09,
+    "i16_S0.75": 79.59,
+    "i16_S0.5": 28.48,
+    "i16_S0.25": 11.58,
+    "i16_S0.1": 4.56,
+    "i16_S0.05": 2.38,
+    "i8_S1.0": 28.85,
+    "i8_S0.75": 31.36,
+    "i8_S0.5": 27.74,
+    "i8_S0.25": 11.63,
+    "i8_S0.1": 4.58,
+    "i8_S0.05": 2.39
+  },
+  "recording_bytes": {
+    "16k_f32": 9216000,
+    "16k_i16": 4608000,
+    "16k_i8": 2304000,
+    "8k_f32": 4608000,
+    "8k_i16": 2304000,
+    "8k_i8": 1152000
+  }
+}

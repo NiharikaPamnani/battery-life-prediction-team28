@@ -1,0 +1,59 @@
+{
+  "packets_sent_by_laptop": 7200,
+  "board_frames_ok": 7201,
+  "expected_frames_ok": 7201,
+  "seq_gaps": 0,
+  "expected_seq_gaps": 0,
+  "bad_crc": 0,
+  "dup": 0,
+  "uart_errors": 0,
+  "samples_board": 2304000,
+  "expected_samples": 2304000,
+  "gap_samples": 0,
+  "features_board_sent": 7199,
+  "features_received": 7199,
+  "expected_features": 7199,
+  "lost_features": 0,
+  "bad_crc_back": 0,
+  "missing_frame_positions": [],
+  "missing_frame_count": 0,
+  "packets_implicated_by_missing_frames": [],
+  "prediction": {
+    "samples": 2304000,
+    "packets_D": 7200,
+    "packets_total_with_END": 7201,
+    "feature_frames": 7199,
+    "frames_per_clip_clean": 49,
+    "straddling_frames": 143
+  },
+  "frames_per_class": {
+    "on": {
+      "total": 1200,
+      "clean": 1176
+    },
+    "off": {
+      "total": 1200,
+      "clean": 1176
+    },
+    "stop": {
+      "total": 1200,
+      "clean": 1176
+    },
+    "go": {
+      "total": 1200,
+      "clean": 1176
+    },
+    "_unknown": {
+      "total": 1200,
+      "clean": 1176
+    },
+    "_silence": {
+      "total": 1199,
+      "clean": 1176
+    }
+  },
+  "straddling": 143,
+  "all_counts_ok": true,
+  "speed": 1.0,
+  "port": "/dev/cu.usbmodem1101"
+}

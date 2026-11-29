@@ -1,0 +1,10 @@
+# Team 28 partition table for the ESP32-S3-DevKitC-1 N16R8 (16 MB flash).
+# The Arduino default assumes a 4 MB chip and gives LittleFS only 1.5 MB.
+# LittleFS.begin() mounts the partition LABELLED "spiffs" (the name is historical; the
+# format is LittleFS), so the data partition must keep that label.
+# Layout: 3 MB app (one copy, no OTA updates) + 12.9 MB file system + 64 kB core dump.
+# Name,    Type, SubType,  Offset,   Size
+nvs,       data, nvs,      0x9000,   0x5000,
+factory,   app,  factory,  0x10000,  0x300000,
+spiffs,    data, spiffs,   0x310000, 0xCE0000,
+coredump,  data, coredump, 0xFF0000, 0x10000,

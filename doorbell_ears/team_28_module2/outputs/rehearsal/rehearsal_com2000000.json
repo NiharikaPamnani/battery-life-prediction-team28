@@ -1,0 +1,78 @@
+{
+  "packets_sent_by_laptop": 7200,
+  "board_frames_ok": 7201,
+  "expected_frames_ok": 7201,
+  "seq_gaps": 0,
+  "expected_seq_gaps": 0,
+  "bad_crc": 0,
+  "dup": 0,
+  "uart_errors": 0,
+  "samples_board": 2304000,
+  "expected_samples": 2304000,
+  "gap_samples": 0,
+  "features_board_sent": 7199,
+  "features_received": 7199,
+  "expected_features": 7199,
+  "lost_features": 0,
+  "bad_crc_back": 0,
+  "missing_frame_positions": [],
+  "missing_frame_count": 0,
+  "packets_implicated_by_missing_frames": [],
+  "port": "/dev/cu.usbmodem5C830013321",
+  "baud": 2000000,
+  "stream_wall_s": 144.93983793258667,
+  "sent_crc": "45c9c660",
+  "psram_crc": "45c9c660",
+  "flash_crc": "45c9c660",
+  "save": {
+    "n": 4608000,
+    "us": 33801333,
+    "crc": 1170851424
+  },
+  "frames_per_class": {
+    "on": {
+      "total": 1200,
+      "clean": 1176
+    },
+    "off": {
+      "total": 1200,
+      "clean": 1176
+    },
+    "stop": {
+      "total": 1200,
+      "clean": 1176
+    },
+    "go": {
+      "total": 1200,
+      "clean": 1176
+    },
+    "_unknown": {
+      "total": 1200,
+      "clean": 1176
+    },
+    "_silence": {
+      "total": 1199,
+      "clean": 1176
+    }
+  },
+  "straddling": 143,
+  "crc_all_match": true,
+  "all_counts_ok": true,
+  "compute_us_mean": 703.8426170301431,
+  "compute_us_max": 759,
+  "lag_s_median": 0.015946333995088935,
+  "lag_s_max": 0.04607395903440192,
+  "info": {
+    "cpu_mhz": 240,
+    "heap_free": 298984,
+    "heap_largest": 245748,
+    "psram_size": 8388608,
+    "psram_free": 3632092,
+    "psram_largest": 3538932,
+    "flash_chip": 16777216,
+    "fs_total": 13500416,
+    "fs_used": 4628480,
+    "stored": 4608000,
+    "where": "psram"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "setting": {
+    "name": "keepup",
+    "fs": 16000,
+    "antialias": true,
+    "fmt": "i16",
+    "scale": 1.0,
+    "win": 480,
+    "hop": 320,
+    "nfft": 512,
+    "mels": 40,
+    "mfcc": 0
+  },
+  "speed": 1.0,
+  "spp": 320,
+  "skip": [],
+  "ids": [
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90,
+    105,
+    120,
+    135
+  ],
+  "expected_features": 499,
+  "lost_features": 491,
+  "bad_crc_back": 0,
+  "packets_sent": 500,
+  "bytes_sent": 320000,
+  "send_seconds": 10.000729958002921,
+  "audio_seconds": 10.0,
+  "board": null,
+  "ready": {
+    "fs": 16000,
+    "fmt": "i16",
+    "win": 480,
+    "hop": 320,
+    "nfft": 512,
+    "out": 40,
+    "feat": 1,
+    "store": "none",
+    "cap": 0
+  },
+  "compute_us_mean": 3551668.875,
+  "compute_us_max": 3573238,
+  "lag_s_median": 15.868879437533906,
+  "lag_s_max": 28.320110291067977,
+  "lag_s_last": 28.320110291067977
+}

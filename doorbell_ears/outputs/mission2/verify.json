@@ -1,0 +1,13 @@
+{
+  "flash_bytes": 4608000,
+  "flash_crc": "45c9c660",
+  "expected": "45c9c660",
+  "match": true,
+  "dump_seconds": 6.838937759399414,
+  "psram_after": {
+    "where": "psram",
+    "n": 0,
+    "crc": 0
+  },
+  "note_first_attempt": "First dump right after power-up over native USB returned 4,604,274 of 4,608,000 bytes (timeout); board-side CRC of flash matched 45c9c660 and every later dump was complete. Transfer loss, not storage loss."
+}

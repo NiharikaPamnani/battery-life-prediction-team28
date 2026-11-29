@@ -1,0 +1,68 @@
+{
+  "packets_sent_by_laptop": 597,
+  "board_frames_ok": 598,
+  "expected_frames_ok": 598,
+  "seq_gaps": 3,
+  "expected_seq_gaps": 3,
+  "bad_crc": 0,
+  "dup": 0,
+  "uart_errors": 0,
+  "samples_board": 191040,
+  "expected_samples": 191040,
+  "gap_samples": 960,
+  "features_board_sent": 594,
+  "features_received": 594,
+  "expected_features": 599,
+  "lost_features": 5,
+  "bad_crc_back": 0,
+  "missing_frame_positions": [
+    9,
+    10,
+    11,
+    199,
+    200
+  ],
+  "missing_frame_count": 5,
+  "packets_implicated_by_missing_frames": [
+    9,
+    10,
+    11,
+    12,
+    199,
+    200,
+    201
+  ],
+  "skip": [
+    10,
+    11,
+    200
+  ],
+  "accounting_finds_exactly_these": true,
+  "frames_off_hop_grid": 0,
+  "first_samples_after_packet_200": [
+    64320,
+    64640,
+    64960
+  ],
+  "board": {
+    "why": "end",
+    "frames_ok": 598,
+    "bad_crc": 0,
+    "bad_len": 0,
+    "seq_gaps": 3,
+    "dup": 0,
+    "samples": 191040,
+    "stored": 0,
+    "where": "none",
+    "store_full": 0,
+    "features": 594,
+    "max_us": 1367,
+    "avg_us": 1285,
+    "uart_errors": 0,
+    "ms": 11986,
+    "pos": 192000,
+    "spp": 320,
+    "gap_samples": 960,
+    "windows_dropped": 2
+  }
+}

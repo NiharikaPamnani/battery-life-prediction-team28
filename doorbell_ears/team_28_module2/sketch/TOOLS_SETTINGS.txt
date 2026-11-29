@@ -1,0 +1,17 @@
+Team 28 -- Arduino Tools settings used for doorbell_board/ (ESP32-S3-DevKitC-1 N16R8)
+
+Board ............... ESP32S3 Dev Module   (esp32 by Espressif Systems, core 4.0.0)
+USB CDC On Boot ..... Enabled
+PSRAM ............... OPI PSRAM            (N16R8 = 16 MB flash, 8 MB OCTAL PSRAM)
+Flash Size .......... 16MB (128Mb)
+Partition Scheme .... Custom -> doorbell_board/partitions.csv
+                      (3 MB app, 12.9 MB LittleFS partition labelled "spiffs", 64 kB coredump)
+Everything else ..... default (CPU 240 MHz, Upload Speed 921600, USB Mode Hardware CDC and JTAG)
+
+arduino-cli FQBN:
+  esp32:esp32:esp32s3:CDCOnBoot=cdc,PSRAM=opi,FlashSize=16M,PartitionScheme=custom
+
+Why: with the defaults, INFO shows psram_size=0 (ERR no psram) and fs_total=1,441,792 on a 16 MB chip.
+LittleFS.begin() mounts the partition labelled "spiffs"; the menu's 16 MB FATFS schemes name theirs
+"ffat", so we use our own partition table.
+Ports on our board: micro-USB = COM (WCH CH343 bridge, 1a86:55d3); USB-C = native USB (303a:1001).

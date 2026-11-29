@@ -1,0 +1,72 @@
+{
+  "1": {
+    "ok": true,
+    "seq_gaps": 0,
+    "bad_crc": 0,
+    "uart_errors": 0,
+    "samples": 192000,
+    "expected": 192000,
+    "lost_features": 0,
+    "ms": 11987
+  },
+  "2": {
+    "ok": true,
+    "seq_gaps": 0,
+    "bad_crc": 0,
+    "uart_errors": 0,
+    "samples": 192000,
+    "expected": 192000,
+    "lost_features": 0,
+    "ms": 5997
+  },
+  "4": {
+    "ok": false,
+    "seq_gaps": 310,
+    "bad_crc": 162,
+    "uart_errors": 0,
+    "samples": 88000,
+    "expected": 192000,
+    "lost_features": 387,
+    "ms": 3156
+  },
+  "8": {
+    "ok": false,
+    "seq_gaps": 472,
+    "bad_crc": 240,
+    "uart_errors": 0,
+    "samples": 24000,
+    "expected": 192000,
+    "lost_features": 529,
+    "ms": 1583
+  },
+  "16": {
+    "ok": false,
+    "seq_gaps": 0,
+    "bad_crc": 146,
+    "uart_errors": 0,
+    "samples": 17280,
+    "expected": 192000,
+    "lost_features": 546,
+    "ms": 319
+  },
+  "32": {
+    "ok": false,
+    "seq_gaps": 0,
+    "bad_crc": 128,
+    "uart_errors": 0,
+    "samples": 16960,
+    "expected": 192000,
+    "lost_features": 547,
+    "ms": 293
+  },
+  "0": {
+    "ok": false,
+    "seq_gaps": 0,
+    "bad_crc": 126,
+    "uart_errors": 0,
+    "samples": 16960,
+    "expected": 192000,
+    "lost_features": 547,
+    "ms": 291
+  }
+}

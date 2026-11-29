@@ -1,0 +1,1097 @@
+{
+  "theory": {
+    "audio_Bps": {
+      "16k_f32": 64000,
+      "16k_i16": 32000,
+      "16k_i8": 16000,
+      "8k_f32": 32000,
+      "8k_i16": 16000,
+      "8k_i8": 8000
+    },
+    "uart_Bps": {
+      "115200": 11520.0,
+      "921600": 92160.0,
+      "2000000": 200000.0
+    },
+    "feature_back_Bps_40mel_hop20ms": 9050,
+    "feature_back_Bps_13mfcc_hop10ms": 7300
+  },
+  "speed0": {
+    "COM_115200_run1": {
+      "expected_features": 0,
+      "lost_features": 0,
+      "bad_crc_back": 0,
+      "packets_sent": 50,
+      "bytes_sent": 32000,
+      "send_seconds": 2.7035248749889433,
+      "audio_seconds": 1.0,
+      "board": {
+        "why": "end",
+        "frames_ok": 51,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 16000,
+        "stored": 0,
+        "where": "none",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 2811,
+        "pos": 16000,
+        "spp": 320,
+        "gap_samples": 0,
+        "windows_dropped": 0
+      },
+      "ready": {
+        "fs": 16000,
+        "fmt": "i16",
+        "win": 480,
+        "hop": 320,
+        "nfft": 512,
+        "out": 40,
+        "feat": 0,
+        "store": "none",
+        "cap": 0
+      },
+      "payload_Bps_board": 11383.849163998577,
+      "wire_Bps_board": 11619.708288865173,
+      "payload_Bps_laptop": 11836.399322987872,
+      "samples_per_s_board": 5691.924581999288,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 16000,
+        "samples_got": 16000
+      }
+    },
+    "COM_115200_run2": {
+      "expected_features": 0,
+      "lost_features": 0,
+      "bad_crc_back": 0,
+      "packets_sent": 50,
+      "bytes_sent": 32000,
+      "send_seconds": 2.7041194590274245,
+      "audio_seconds": 1.0,
+      "board": {
+        "why": "end",
+        "frames_ok": 51,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 16000,
+        "stored": 0,
+        "where": "none",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 2812,
+        "pos": 16000,
+        "spp": 320,
+        "gap_samples": 0,
+        "windows_dropped": 0
+      },
+      "ready": {
+        "fs": 16000,
+        "fmt": "i16",
+        "win": 480,
+        "hop": 320,
+        "nfft": 512,
+        "out": 40,
+        "feat": 0,
+        "store": "none",
+        "cap": 0
+      },
+      "payload_Bps_board": 11379.800853485065,
+      "wire_Bps_board": 11615.576102418208,
+      "payload_Bps_laptop": 11833.796725648082,
+      "samples_per_s_board": 5689.9004267425325,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 16000,
+        "samples_got": 16000
+      }
+    },
+    "COM_921600_run1": {
+      "expected_features": 0,
+      "lost_features": 0,
+      "bad_crc_back": 0,
+      "packets_sent": 720,
+      "bytes_sent": 460800,
+      "send_seconds": 5.084806374972686,
+      "audio_seconds": 14.4,
+      "board": {
+        "why": "end",
+        "frames_ok": 721,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 230400,
+        "stored": 0,
+        "where": "none",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 5098,
+        "pos": 230400,
+        "spp": 320,
+        "gap_samples": 0,
+        "windows_dropped": 0
+      },
+      "ready": {
+        "fs": 16000,
+        "fmt": "i16",
+        "win": 480,
+        "hop": 320,
+        "nfft": 512,
+        "out": 40,
+        "feat": 0,
+        "store": "none",
+        "cap": 0
+      },
+      "payload_Bps_board": 90388.38760298156,
+      "wire_Bps_board": 92226.95174578266,
+      "payload_Bps_laptop": 90622.91973752397,
+      "samples_per_s_board": 45194.19380149078,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 230400,
+        "samples_got": 230400
+      }
+    },
+    "COM_921600_run2": {
+      "expected_features": 0,
+      "lost_features": 0,
+      "bad_crc_back": 0,
+      "packets_sent": 720,
+      "bytes_sent": 460800,
+      "send_seconds": 5.078343125001993,
+      "audio_seconds": 14.4,
+      "board": {
+        "why": "end",
+        "frames_ok": 721,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 230400,
+        "stored": 0,
+        "where": "none",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 5098,
+        "pos": 230400,
+        "spp": 320,
+        "gap_samples": 0,
+        "windows_dropped": 0
+      },
+      "ready": {
+        "fs": 16000,
+        "fmt": "i16",
+        "win": 480,
+        "hop": 320,
+        "nfft": 512,
+        "out": 40,
+        "feat": 0,
+        "store": "none",
+        "cap": 0
+      },
+      "payload_Bps_board": 90388.38760298156,
+      "wire_Bps_board": 92226.95174578266,
+      "payload_Bps_laptop": 90738.25628901733,
+      "samples_per_s_board": 45194.19380149078,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 230400,
+        "samples_got": 230400
+      }
+    },
+    "COM_2000000_run1": {
+      "expected_features": 0,
+      "lost_features": 0,
+      "bad_crc_back": 0,
+      "packets_sent": 1563,
+      "bytes_sent": 1000000,
+      "send_seconds": 5.152398083009757,
+      "audio_seconds": 31.25,
+      "board": {
+        "why": "end",
+        "frames_ok": 1564,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 500000,
+        "stored": 0,
+        "where": "none",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 5159,
+        "pos": 500000,
+        "spp": 320,
+        "gap_samples": 0,
+        "windows_dropped": 0
+      },
+      "ready": {
+        "fs": 16000,
+        "fmt": "i16",
+        "win": 480,
+        "hop": 320,
+        "nfft": 512,
+        "out": 40,
+        "feat": 0,
+        "store": "none",
+        "cap": 0
+      },
+      "payload_Bps_board": 193836.0147315371,
+      "wire_Bps_board": 197777.08858305874,
+      "payload_Bps_laptop": 194084.38243495603,
+      "samples_per_s_board": 96918.00736576856,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 500000,
+        "samples_got": 500000
+      }
+    },
+    "COM_2000000_run2": {
+      "expected_features": 0,
+      "lost_features": 0,
+      "bad_crc_back": 0,
+      "packets_sent": 1563,
+      "bytes_sent": 1000000,
+      "send_seconds": 5.142458499991335,
+      "audio_seconds": 31.25,
+      "board": {
+        "why": "end",
+        "frames_ok": 1564,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 500000,
+        "stored": 0,
+        "where": "none",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 5155,
+        "pos": 500000,
+        "spp": 320,
+        "gap_samples": 0,
+        "windows_dropped": 0
+      },
+      "ready": {
+        "fs": 16000,
+        "fmt": "i16",
+        "win": 480,
+        "hop": 320,
+        "nfft": 512,
+        "out": 40,
+        "feat": 0,
+        "store": "none",
+        "cap": 0
+      },
+      "payload_Bps_board": 193986.42095053344,
+      "wire_Bps_board": 197930.5528612997,
+      "payload_Bps_laptop": 194459.51775822497,
+      "samples_per_s_board": 96993.21047526672,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 500000,
+        "samples_got": 500000
+      }
+    },
+    "USB_native_run1": {
+      "expected_features": 0,
+      "lost_features": 0,
+      "bad_crc_back": 0,
+      "packets_sent": 1563,
+      "bytes_sent": 1000000,
+      "send_seconds": 1.6007133749662898,
+      "audio_seconds": 31.25,
+      "board": {
+        "why": "timeout",
+        "frames_ok": 54,
+        "bad_crc": 382,
+        "bad_len": 1,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 17280,
+        "stored": 0,
+        "where": "none",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 238,
+        "pos": 17280,
+        "spp": 320,
+        "gap_samples": 0,
+        "windows_dropped": 0
+      },
+      "ready": {
+        "fs": 16000,
+        "fmt": "i16",
+        "win": 480,
+        "hop": 320,
+        "nfft": 512,
+        "out": 40,
+        "feat": 0,
+        "store": "none",
+        "cap": 0
+      },
+      "payload_Bps_board": 4201680.672268908,
+      "wire_Bps_board": 4287109.243697479,
+      "payload_Bps_laptop": 624721.4620925245,
+      "samples_per_s_board": 72605.04201680672,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 382,
+        "uart_errors": 0,
+        "samples_expected": 500000,
+        "samples_got": 17280
+      }
+    },
+    "USB_native_run2": {
+      "expected_features": 0,
+      "lost_features": 0,
+      "bad_crc_back": 0,
+      "packets_sent": 1563,
+      "bytes_sent": 1000000,
+      "send_seconds": 1.5973922500270419,
+      "audio_seconds": 31.25,
+      "board": {
+        "why": "timeout",
+        "frames_ok": 54,
+        "bad_crc": 385,
+        "bad_len": 3,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 17280,
+        "stored": 0,
+        "where": "none",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 239,
+        "pos": 17280,
+        "spp": 320,
+        "gap_samples": 0,
+        "windows_dropped": 0
+      },
+      "ready": {
+        "fs": 16000,
+        "fmt": "i16",
+        "win": 480,
+        "hop": 320,
+        "nfft": 512,
+        "out": 40,
+        "feat": 0,
+        "store": "none",
+        "cap": 0
+      },
+      "payload_Bps_board": 4184100.418410042,
+      "wire_Bps_board": 4269171.548117155,
+      "payload_Bps_laptop": 626020.3152876642,
+      "samples_per_s_board": 72301.25523012552,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 385,
+        "uart_errors": 0,
+        "samples_expected": 500000,
+        "samples_got": 17280
+      }
+    }
+  },
+  "realtime": {
+    "COM_115200_16k_f32": {
+      "needed_wire_Bps": 64650.00000000001,
+      "board_ms_for_4s": 22323,
+      "keeps_up": false,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 64000,
+        "samples_got": 64000
+      }
+    },
+    "COM_115200_16k_i16": {
+      "needed_wire_Bps": 32650.0,
+      "board_ms_for_4s": 11269,
+      "keeps_up": false,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 64000,
+        "samples_got": 64000
+      }
+    },
+    "COM_115200_16k_i8": {
+      "needed_wire_Bps": 16650.0,
+      "board_ms_for_4s": 5743,
+      "keeps_up": false,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 64000,
+        "samples_got": 64000
+      }
+    },
+    "COM_115200_8k_i16": {
+      "needed_wire_Bps": 16325.0,
+      "board_ms_for_4s": 5629,
+      "keeps_up": false,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 32000,
+        "samples_got": 32000
+      }
+    },
+    "COM_115200_8k_i8": {
+      "needed_wire_Bps": 8325.0,
+      "board_ms_for_4s": 3980,
+      "keeps_up": true,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 32000,
+        "samples_got": 32000
+      }
+    },
+    "COM_921600_16k_f32": {
+      "needed_wire_Bps": 64650.00000000001,
+      "board_ms_for_4s": 3993,
+      "keeps_up": true,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 64000,
+        "samples_got": 64000
+      }
+    },
+    "COM_921600_16k_i16": {
+      "needed_wire_Bps": 32650.0,
+      "board_ms_for_4s": 3986,
+      "keeps_up": true,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 64000,
+        "samples_got": 64000
+      }
+    },
+    "COM_921600_16k_i8": {
+      "needed_wire_Bps": 16650.0,
+      "board_ms_for_4s": 3983,
+      "keeps_up": true,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 64000,
+        "samples_got": 64000
+      }
+    },
+    "COM_921600_8k_i16": {
+      "needed_wire_Bps": 16325.0,
+      "board_ms_for_4s": 3966,
+      "keeps_up": true,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 32000,
+        "samples_got": 32000
+      }
+    },
+    "COM_921600_8k_i8": {
+      "needed_wire_Bps": 8325.0,
+      "board_ms_for_4s": 3963,
+      "keeps_up": true,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 32000,
+        "samples_got": 32000
+      }
+    },
+    "COM_2000000_16k_f32": {
+      "needed_wire_Bps": 64650.00000000001,
+      "board_ms_for_4s": 3986,
+      "keeps_up": true,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 64000,
+        "samples_got": 64000
+      }
+    },
+    "COM_2000000_16k_i16": {
+      "needed_wire_Bps": 32650.0,
+      "board_ms_for_4s": 3983,
+      "keeps_up": true,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 64000,
+        "samples_got": 64000
+      }
+    },
+    "COM_2000000_16k_i8": {
+      "needed_wire_Bps": 16650.0,
+      "board_ms_for_4s": 3982,
+      "keeps_up": true,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 64000,
+        "samples_got": 64000
+      }
+    },
+    "COM_2000000_8k_i16": {
+      "needed_wire_Bps": 16325.0,
+      "board_ms_for_4s": 3963,
+      "keeps_up": true,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 32000,
+        "samples_got": 32000
+      }
+    },
+    "COM_2000000_8k_i8": {
+      "needed_wire_Bps": 8325.0,
+      "board_ms_for_4s": 3962,
+      "keeps_up": true,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 32000,
+        "samples_got": 32000
+      }
+    },
+    "USB_native_16k_f32": {
+      "needed_wire_Bps": 64650.00000000001,
+      "board_ms_for_4s": 3990,
+      "keeps_up": true,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 64000,
+        "samples_got": 64000
+      }
+    },
+    "USB_native_16k_i16": {
+      "needed_wire_Bps": 32650.0,
+      "board_ms_for_4s": 3985,
+      "keeps_up": true,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 64000,
+        "samples_got": 64000
+      }
+    },
+    "USB_native_16k_i8": {
+      "needed_wire_Bps": 16650.0,
+      "board_ms_for_4s": 3983,
+      "keeps_up": true,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 64000,
+        "samples_got": 64000
+      }
+    },
+    "USB_native_8k_i16": {
+      "needed_wire_Bps": 16325.0,
+      "board_ms_for_4s": 3966,
+      "keeps_up": true,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 32000,
+        "samples_got": 32000
+      }
+    },
+    "USB_native_8k_i8": {
+      "needed_wire_Bps": 8325.0,
+      "board_ms_for_4s": 3963,
+      "keeps_up": true,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 32000,
+        "samples_got": 32000
+      }
+    }
+  },
+  "spp": {
+    "COM_8": {
+      "expected_features": 0,
+      "lost_features": 0,
+      "bad_crc_back": 0,
+      "packets_sent": 31250,
+      "bytes_sent": 500000,
+      "send_seconds": 4.543964624986984,
+      "audio_seconds": 15.625,
+      "board": {
+        "why": "end",
+        "frames_ok": 31251,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 250000,
+        "stored": 0,
+        "where": "none",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 4548,
+        "pos": 250000,
+        "spp": 8,
+        "gap_samples": 0,
+        "windows_dropped": 0
+      },
+      "ready": {
+        "fs": 16000,
+        "fmt": "i16",
+        "win": 480,
+        "hop": 320,
+        "nfft": 512,
+        "out": 40,
+        "feat": 0,
+        "store": "none",
+        "cap": 0
+      },
+      "payload_Bps_board": 109938.43447669304,
+      "wire_Bps_board": 199266.27088830256,
+      "payload_Bps_laptop": 110036.06789774078,
+      "samples_per_s_board": 54969.21723834652,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 250000,
+        "samples_got": 250000
+      }
+    },
+    "COM_64": {
+      "expected_features": 0,
+      "lost_features": 0,
+      "bad_crc_back": 0,
+      "packets_sent": 3907,
+      "bytes_sent": 500000,
+      "send_seconds": 2.748135457979515,
+      "audio_seconds": 15.625,
+      "board": {
+        "why": "end",
+        "frames_ok": 3908,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 250000,
+        "stored": 0,
+        "where": "none",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 2752,
+        "pos": 250000,
+        "spp": 64,
+        "gap_samples": 0,
+        "windows_dropped": 0
+      },
+      "ready": {
+        "fs": 16000,
+        "fmt": "i16",
+        "win": 480,
+        "hop": 320,
+        "nfft": 512,
+        "out": 40,
+        "feat": 0,
+        "store": "none",
+        "cap": 0
+      },
+      "payload_Bps_board": 181686.0465116279,
+      "wire_Bps_board": 200146.8023255814,
+      "payload_Bps_laptop": 181941.5409630536,
+      "samples_per_s_board": 90843.02325581395,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 250000,
+        "samples_got": 250000
+      }
+    },
+    "COM_320": {
+      "expected_features": 0,
+      "lost_features": 0,
+      "bad_crc_back": 0,
+      "packets_sent": 782,
+      "bytes_sent": 500000,
+      "send_seconds": 2.562203750014305,
+      "audio_seconds": 15.625,
+      "board": {
+        "why": "end",
+        "frames_ok": 783,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 250000,
+        "stored": 0,
+        "where": "none",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 2575,
+        "pos": 250000,
+        "spp": 320,
+        "gap_samples": 0,
+        "windows_dropped": 0
+      },
+      "ready": {
+        "fs": 16000,
+        "fmt": "i16",
+        "win": 480,
+        "hop": 320,
+        "nfft": 512,
+        "out": 40,
+        "feat": 0,
+        "store": "none",
+        "cap": 0
+      },
+      "payload_Bps_board": 194174.75728155338,
+      "wire_Bps_board": 198127.76699029125,
+      "payload_Bps_laptop": 195144.511827839,
+      "samples_per_s_board": 97087.37864077669,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 250000,
+        "samples_got": 250000
+      }
+    },
+    "COM_1024": {
+      "expected_features": 0,
+      "lost_features": 0,
+      "bad_crc_back": 0,
+      "packets_sent": 245,
+      "bytes_sent": 500000,
+      "send_seconds": 2.561497832997702,
+      "audio_seconds": 15.625,
+      "board": {
+        "why": "end",
+        "frames_ok": 246,
+        "bad_crc": 0,
+        "bad_len": 0,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 250000,
+        "stored": 0,
+        "where": "none",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 2568,
+        "pos": 250000,
+        "spp": 1024,
+        "gap_samples": 0,
+        "windows_dropped": 0
+      },
+      "ready": {
+        "fs": 16000,
+        "fmt": "i16",
+        "win": 480,
+        "hop": 320,
+        "nfft": 512,
+        "out": 40,
+        "feat": 0,
+        "store": "none",
+        "cap": 0
+      },
+      "payload_Bps_board": 194704.04984423675,
+      "wire_Bps_board": 195949.3769470405,
+      "payload_Bps_laptop": 195198.29123370902,
+      "samples_per_s_board": 97352.02492211838,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 0,
+        "uart_errors": 0,
+        "samples_expected": 250000,
+        "samples_got": 250000
+      }
+    },
+    "USB_8": {
+      "expected_features": 0,
+      "lost_features": 0,
+      "bad_crc_back": 0,
+      "packets_sent": 31250,
+      "bytes_sent": 500000,
+      "send_seconds": 1.4292452080408111,
+      "audio_seconds": 15.625,
+      "board": {
+        "why": "timeout",
+        "frames_ok": 1320,
+        "bad_crc": 1082,
+        "bad_len": 1176,
+        "seq_gaps": 29059,
+        "dup": 0,
+        "samples": 10560,
+        "stored": 0,
+        "where": "none",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 1595,
+        "pos": 243032,
+        "spp": 8,
+        "gap_samples": 232472,
+        "windows_dropped": 0
+      },
+      "ready": {
+        "fs": 16000,
+        "fmt": "i16",
+        "win": 480,
+        "hop": 320,
+        "nfft": 512,
+        "out": 40,
+        "feat": 0,
+        "store": "none",
+        "cap": 0
+      },
+      "payload_Bps_board": 313479.6238244514,
+      "wire_Bps_board": 568189.9686520377,
+      "payload_Bps_laptop": 349835.0018506571,
+      "samples_per_s_board": 6620.689655172414,
+      "loss": {
+        "seq_gaps": 29059,
+        "bad_crc": 1082,
+        "uart_errors": 0,
+        "samples_expected": 250000,
+        "samples_got": 10560
+      }
+    },
+    "USB_64": {
+      "expected_features": 0,
+      "lost_features": 0,
+      "bad_crc_back": 0,
+      "packets_sent": 3907,
+      "bytes_sent": 500000,
+      "send_seconds": 0.9289007500046864,
+      "audio_seconds": 15.625,
+      "board": {
+        "why": "timeout",
+        "frames_ok": 269,
+        "bad_crc": 860,
+        "bad_len": 49,
+        "seq_gaps": 3268,
+        "dup": 0,
+        "samples": 17216,
+        "stored": 0,
+        "where": "none",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 1033,
+        "pos": 226368,
+        "spp": 64,
+        "gap_samples": 209152,
+        "windows_dropped": 0
+      },
+      "ready": {
+        "fs": 16000,
+        "fmt": "i16",
+        "win": 480,
+        "hop": 320,
+        "nfft": 512,
+        "out": 40,
+        "feat": 0,
+        "store": "none",
+        "cap": 0
+      },
+      "payload_Bps_board": 484027.10551790905,
+      "wire_Bps_board": 533208.1316553728,
+      "payload_Bps_laptop": 538270.6387065329,
+      "samples_per_s_board": 16666.021297192645,
+      "loss": {
+        "seq_gaps": 3268,
+        "bad_crc": 860,
+        "uart_errors": 0,
+        "samples_expected": 250000,
+        "samples_got": 17216
+      }
+    },
+    "USB_320": {
+      "expected_features": 0,
+      "lost_features": 0,
+      "bad_crc_back": 0,
+      "packets_sent": 782,
+      "bytes_sent": 500000,
+      "send_seconds": 0.8002657920005731,
+      "audio_seconds": 15.625,
+      "board": {
+        "why": "timeout",
+        "frames_ok": 54,
+        "bad_crc": 184,
+        "bad_len": 1,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 17280,
+        "stored": 0,
+        "where": "none",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 239,
+        "pos": 17280,
+        "spp": 320,
+        "gap_samples": 0,
+        "windows_dropped": 0
+      },
+      "ready": {
+        "fs": 16000,
+        "fmt": "i16",
+        "win": 480,
+        "hop": 320,
+        "nfft": 512,
+        "out": 40,
+        "feat": 0,
+        "store": "none",
+        "cap": 0
+      },
+      "payload_Bps_board": 2092050.209205021,
+      "wire_Bps_board": 2134640.1673640166,
+      "payload_Bps_laptop": 624792.418966275,
+      "samples_per_s_board": 72301.25523012552,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 184,
+        "uart_errors": 0,
+        "samples_expected": 250000,
+        "samples_got": 17280
+      }
+    },
+    "USB_1024": {
+      "expected_features": 0,
+      "lost_features": 0,
+      "bad_crc_back": 0,
+      "packets_sent": 245,
+      "bytes_sent": 500000,
+      "send_seconds": 0.8071754580014385,
+      "audio_seconds": 15.625,
+      "board": {
+        "why": "timeout",
+        "frames_ok": 17,
+        "bad_crc": 54,
+        "bad_len": 2,
+        "seq_gaps": 0,
+        "dup": 0,
+        "samples": 17408,
+        "stored": 0,
+        "where": "none",
+        "store_full": 0,
+        "features": 0,
+        "max_us": 0,
+        "avg_us": 0,
+        "uart_errors": 0,
+        "ms": 237,
+        "pos": 17408,
+        "spp": 1024,
+        "gap_samples": 0,
+        "windows_dropped": 0
+      },
+      "ready": {
+        "fs": 16000,
+        "fmt": "i16",
+        "win": 480,
+        "hop": 320,
+        "nfft": 512,
+        "out": 40,
+        "feat": 0,
+        "store": "none",
+        "cap": 0
+      },
+      "payload_Bps_board": 2109704.641350211,
+      "wire_Bps_board": 2123198.312236287,
+      "payload_Bps_laptop": 619444.0069300383,
+      "samples_per_s_board": 73451.47679324895,
+      "loss": {
+        "seq_gaps": 0,
+        "bad_crc": 54,
+        "uart_errors": 0,
+        "samples_expected": 250000,
+        "samples_got": 17408
+      }
+    }
+  }
+}
