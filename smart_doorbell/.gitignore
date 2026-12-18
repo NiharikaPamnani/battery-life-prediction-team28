@@ -1,0 +1,6 @@
+.venv/
+.battery/
+__pycache__/
+.ipynb_checkpoints/
+scene_*.npz
+.DS_Store

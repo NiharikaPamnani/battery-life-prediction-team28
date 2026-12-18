@@ -1,3 +1,7 @@
+## [Complete smart doorbell · Team 28 course project](smart_doorbell/TEAM28.md)
+
+[Report](smart_doorbell/Team28_Smart_Doorbell.pdf) · [Notebook](smart_doorbell/project_models.ipynb) · [Board results](smart_doorbell/board_scores.json) · [Demo instructions](smart_doorbell/TEAM28.md)
+
 # BatteryLife AI — Smart Battery Intelligence
 
 **AI255TBD Edge AI · Module 1 · Team 28**
